@@ -134,9 +134,8 @@
 
   setSelect(
     'batch_connect_session_context_vscode_module',
-      'code-server/4.151.0',
-    'vscode/1.138.0 (able)'
-    
+    'code-server/4.151.0',
+    'vscode/1.151.0 (able)'
   );
 
 // Set default compute resources
